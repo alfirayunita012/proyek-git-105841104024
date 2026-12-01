@@ -4,7 +4,7 @@ riwayat = []
 
 
 def tampilkan_menu():
-    print("\n=== KALKULATOR INTERAKTIF ===")
+    print("\n=== APLIKASI KALKULATOR ===")
     print("1. Penjumlahan")
     print("2. Pengurangan")
     print("3. Perkalian")
