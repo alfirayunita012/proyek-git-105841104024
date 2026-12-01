@@ -10,5 +10,16 @@ def tampilkan_menu():
     print("5. Keluar")
 
 
+def tambah(a, b):
+    return a + b
+
+
+def kurang(a, b):
+    return a - b
+
+
 if __name__ == "__main__":
     tampilkan_menu()
+    print("\nContoh operasi:")
+    print("5 + 3 =", tambah(5, 3))
+    print("8 - 2 =", kurang(8, 2))
