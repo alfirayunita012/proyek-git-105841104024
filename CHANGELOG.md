@@ -2,13 +2,21 @@
 
 
 
-Semua perubahan penting pada proyek ini akan dicatat di sini.
+Catatan perubahan pada proyek Kalkulator Interaktif.
 
 
 
-\## \[1.0.0] - Belum dirilis
+\## \[1.0.0] - 2026-12-01
 
-\- Inisialisasi proyek kalkulator interaktif.
+\- Membuat menu utama kalkulator.
 
-\- Menyiapkan dokumentasi awal proyek.
+\- Menambahkan operasi penjumlahan dan pengurangan.
+
+\- Menambahkan operasi perkalian dan pembagian.
+
+\- Menambahkan validasi input angka.
+
+\- Menambahkan fitur riwayat perhitungan.
+
+\- Melengkapi dokumentasi penggunaan.
 
