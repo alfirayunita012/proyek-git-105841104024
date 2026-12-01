@@ -1,4 +1,3 @@
-
 # kalkulator.py - Kalkulator Interaktif
 
 def tampilkan_menu():
@@ -28,6 +27,14 @@ def bagi(a, b):
     return a / b
 
 
+def baca_angka(pesan):
+    while True:
+        try:
+            return float(input(pesan))
+        except ValueError:
+            print("Input tidak valid! Masukkan angka.")
+
+
 if __name__ == "__main__":
     tampilkan_menu()
     print("\nContoh operasi:")
@@ -36,3 +43,7 @@ if __name__ == "__main__":
     print("4 x 3 =", kali(4, 3))
     print("10 : 2 =", bagi(10, 2))
     print("10 : 0 =", bagi(10, 0))
+
+    print("\nUji validasi input:")
+    angka = baca_angka("Masukkan angka: ")
+    print("Angka yang dimasukkan:", angka)
