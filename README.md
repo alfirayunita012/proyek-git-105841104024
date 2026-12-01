@@ -2,35 +2,47 @@
 
 
 
-\*\*Deskripsi:\*\* Aplikasi kalkulator sederhana berbasis Python yang dapat melakukan operasi matematika dasar.
-
-
-
 \*\*Dibuat oleh:\*\* Alfira Yunita Syam  
 
 \*\*NIM:\*\* 105841104024
 
 
 
+\## Deskripsi
+
+Kalkulator Interaktif merupakan aplikasi sederhana berbasis Python yang digunakan untuk melakukan operasi matematika dasar melalui menu pilihan.
+
+
+
 \## Fitur
 
-\- Menu utama kalkulator
+1\. Penjumlahan.
 
-\- Operasi penjumlahan dan pengurangan
+2\. Pengurangan.
 
-\- Operasi perkalian dan pembagian
+3\. Perkalian.
 
-\- Validasi input angka
+4\. Pembagian dengan validasi pembagi nol.
 
-\- Riwayat perhitungan
+5\. Validasi input angka.
+
+6\. Penyimpanan dan penampilan riwayat perhitungan.
+
+
+
+\## Persyaratan
+
+\- Python 3 sudah terinstal.
+
+\- Git (jika ingin mengunduh proyek melalui Git).
 
 
 
 \## Cara Menjalankan
 
-1\. Pastikan Python sudah terinstal.
+1\. Buka Command Prompt.
 
-2\. Buka terminal pada folder proyek.
+2\. Masuk ke folder proyek.
 
 3\. Jalankan perintah:
 
@@ -41,4 +53,36 @@
 python kalkulator.py
 
 ```
+
+
+
+\## Cara Menggunakan
+
+1\. Pilih menu operasi angka 1 sampai 4.
+
+2\. Masukkan dua angka yang ingin dihitung.
+
+3\. Hasil perhitungan akan ditampilkan.
+
+4\. Pilih menu 5 untuk melihat riwayat perhitungan.
+
+5\. Pilih menu 6 untuk keluar dari aplikasi.
+
+
+
+\## Penanganan Kesalahan
+
+\- Input selain angka akan ditolak dan diminta ulang.
+
+\- Pembagian dengan nol akan menampilkan pesan kesalahan.
+
+
+
+\## Teknologi
+
+\- Bahasa pemrograman Python
+
+\- Git
+
+\- GitHub
 
