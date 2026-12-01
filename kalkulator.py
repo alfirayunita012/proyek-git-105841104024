@@ -4,7 +4,8 @@ riwayat = []
 
 
 def tampilkan_menu():
-print("\n=== KALKULATOR DIGITAL ===")    print("1. Penjumlahan")
+    print("\n=== KALKULATOR DIGITAL ===")
+    print("1. Penjumlahan")
     print("2. Pengurangan")
     print("3. Perkalian")
     print("4. Pembagian")
